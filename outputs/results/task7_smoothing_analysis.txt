@@ -1,0 +1,13 @@
+Task 2 Alpha Comparison (Validation):
+ alpha  k  normalise unk_mode  val_accuracy  val_macro_f1  val_unknown_accuracy
+ 1.000  1       True  classes      0.809723      0.472046              0.562751
+ 0.100  1       True  classes      0.839382      0.550865              0.568768
+ 0.010  1       True  classes      0.842201      0.578530              0.570487
+ 0.001  1       True  classes      0.842619      0.601954              0.570774
+
+Effect of add-alpha smoothing:
+- pi: adds alpha to sentence-initial tag counts; prevents 0 start probability.
+- A: adds alpha to tag-to-tag transitions; prevents 0 transition probability.
+- B: adds alpha to word-tag emissions; reserves mass for <UNK> classes.
+- Selected alpha=0.001 achieves highest validation accuracy (84.26%) and macro F1 (0.6020).
+  Excessive smoothing (alpha=1.0, 80.97%) flattens informative lexical/transition differences.

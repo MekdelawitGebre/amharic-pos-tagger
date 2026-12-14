@@ -1,0 +1,4 @@
+Manually tagged sentences: 20, tokens: 210
+Accuracy: 70.00%
+Macro F1: 0.496
+Cohen's kappa between annotators: 0.772
