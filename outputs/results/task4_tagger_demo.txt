@@ -1,0 +1,36 @@
+--- sentence 1 ---
+ዛሬ	ADV
+ጠዋት	VP	<UNK>
+ከባድ	ADJ
+ዝናብ	N
+ዘነበ	V	<UNK>
+።	PUNC
+--- sentence 2 ---
+ወንድሜ	N	<UNK>
+አዲስ	ADJ
+ስልክ	N
+ገዛ	V	<UNK>
+።	PUNC
+--- sentence 3 ---
+መንግሥት	N
+የትምህርት	NP
+ጥራትን	N	<UNK>
+ለማሻሻል	NP
+እየሠራ	V
+ነው	AUX
+።	PUNC
+--- sentence 4 ---
+ሐኪሞቹ	N	<UNK>
+ለታማሚዎች	NP	<UNK>
+ነፃ	ADJ
+ሕክምና	N
+ሰጡ	V
+።	PUNC
+--- sentence 5 ---
+ልጆቹ	N	<UNK>
+በሜዳው	NP	<UNK>
+ላይ	PREP
+ኳስ	VP	<UNK>
+እየተጫወቱ	V	<UNK>
+ነበር	AUX
+።	PUNC

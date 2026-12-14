@@ -1,0 +1,6 @@
+{
+  "alpha": 0.001,
+  "k": 1,
+  "norm": true,
+  "unk_mode": "classes"
+}

@@ -1,0 +1,3 @@
+ኢትዮጵያ/N  በአፍሪካ/NP  ትልቅ/ADJ  አገር/N  ናት/V[UNK]  ።/PUNC
+ሚኒስትሩ/N  ትናንት/ADV  በአዲስ/ADJP  አበባ/N  መግለጫ/N  ሰጡ/V  ።/PUNC
+ተማሪዎቹ/N  በኳንተምኮምፒዩተር/NP[UNK]  ላይ/PREP  ጥናት/N  አደረጉ/V  ።/PUNC
