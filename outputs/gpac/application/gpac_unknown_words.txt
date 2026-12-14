@@ -1,0 +1,4 @@
+GPAC sentences: 500, tokens: 6886
+Unknown tokens in GPAC: 45.67%
+Unknown tokens in WIC test: 17.62%
+Frequent unknown words: ?  )  (  እኔ  ዓ  ም  እኛ  እንዲህ  ናት  የ  አገራት  ይሄ  ማን  መጽሐፍ  ልክ  ለምን  ድምፅ  ማንም  ለምሳሌ  እዚህ
