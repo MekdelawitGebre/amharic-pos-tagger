@@ -37,8 +37,12 @@ amharic_pos_tagger/
 - **Python**: 3.9+
 - **External libraries** (`requirements.txt`): `numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn` (metrics only).
 
+### 1. Clone & Set Up Environment
+
 **Windows (PowerShell)**:
 ```powershell
+git clone https://github.com/MekdelawitGebre/amharic-pos-tagger.git
+cd amharic-pos-tagger
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -46,9 +50,36 @@ python -m venv .venv
 
 **Linux / macOS**:
 ```bash
+git clone https://github.com/MekdelawitGebre/amharic-pos-tagger.git
+cd amharic-pos-tagger
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
+
+### 2. Download & Place Required Datasets
+If `data/wic.vert.gz` or `data/gpac/gpac.txt` are not included in your clone (e.g., `gpac.txt` is ~1 GB and excluded from Git), download both corpora and place them in the exact paths below:
+
+```text
+amharic-pos-tagger/
+└── data/
+    ├── wic.vert.gz            # Raw WIC vertical corpus
+    └── gpac/
+        └── gpac.txt           # Raw GPAC plain-text corpus
+```
+
+**Windows (PowerShell)**:
+```powershell
+New-Item -ItemType Directory -Force -Path data\gpac
+# Place your downloaded wic.vert.gz into data\wic.vert.gz
+# Place your downloaded gpac.txt into data\gpac\gpac.txt
+```
+
+**Linux / macOS**:
+```bash
+mkdir -p data/gpac
+# Place your downloaded wic.vert.gz into data/wic.vert.gz
+# Place your downloaded gpac.txt into data/gpac/gpac.txt
 ```
 
 ## D. Running the Project

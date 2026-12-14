@@ -32,3 +32,5 @@ htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
+
+data/gpac/gpac.txt
