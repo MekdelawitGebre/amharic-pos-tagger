@@ -1,0 +1,8 @@
+﻿decision,count
+transliteration column excluded,200514
+fixed: space inside token replaced by _,5439
+fixed: invalid tag on end punctuation set to PUNC,1
+dropped: empty token,31
+fixed: space inside tag removed,1
+dropped: invalid tag,15
+sentences formed using final punctuation and title/dateline markup,8072

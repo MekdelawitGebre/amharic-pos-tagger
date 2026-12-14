@@ -1,0 +1,38 @@
+File: wic.vert.gz
+MD5: fce181efd29e144d6ae8ccac4ab481ba
+Markup lines: {'doc': 1065, 'title': 1065, '/title': 1065, 'dateline': 1065}
+Columns per token line: {3: 200545, 2: 16}
+Distinct values per column: {0: 5000, 1: 35, 2: 5000}
+Column interpretation: col 0 = Amharic word/token, col 1 = POS tag, col 2 = transliteration (intentionally excluded)
+Sentence boundary convention: no <s>/<sentence> markup; inferred from sentence-final punctuation + <title>/<dateline>/<doc> boundaries
+First lines:
+<doc id="mes01a1.htm">
+<title>
+ልዩ	ADJ	lyu
+ዞኑ	N	zonu
+ያስገነባቸው	VREL	yasgenebacew
+ፕሮጀክቶች	N	projektoc
+50ሺ	NUMCR	50xi
+ነዋሪዎችን	N	newariwocn
+ተጠቃሚ	ADJ	teTeqami
+አደረጉ	V	aderegu
+።	PUNC	::
+</title>
+<dateline place="አዳማ" month="መስከረም" date="1/1994/(WIC)/" />
+በአዳማ	NP	beadama
+ልዩ	ADJ	lyu
+ዞን	N	zon
+በተጠናቀቀው	VP	beteTenaqeqew
+የበጀት	NP	yebejet
+አመት	N	amet
+በ6.8ሚሊየን	NUMP	be6.8miliyen
+ብር	N	br
+ከተጀመሩት	VP	ketejemerut
+12	NUMCR	12
+ፕሮጀክቶች	N	projektoc
+መካከል	PREP	mekakel
+አብዛኞቹ	ADJ	abzaNocu
+ተጠናቅቀው	V	teTenaqqew
+50ሺ	NUMCR	50xi
+ነዋሪዎችን	N	newariwocn
+ተጠቃሚ	N	teTeqami
