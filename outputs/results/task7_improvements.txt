@@ -1,0 +1,5 @@
+- Second-order (trigram) HMM with interpolation to use two previous tags.
+- Suffix and prefix based unknown-word model instead of a few fixed classes.
+- Morphological segmentation to split prepositions, conjunctions and articles.
+- Discriminative taggers (MaxEnt/MEMM, CRF) with prefix, suffix and neighbour features.
+- Correct annotation inconsistencies in WIC and annotate some non-news text.
