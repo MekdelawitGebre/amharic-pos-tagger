@@ -1,0 +1,6 @@
+Single longest test sentence: 74 tokens
+  Raw probability product: 3.8917212045896904e-229
+  Log-space score: -525.9331
+Artificial 2-sentence sequence (130 tokens, for 0.0 demo):
+  Raw probability product: 0.0
+  Log-space score: -929.8022

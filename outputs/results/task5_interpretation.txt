@@ -1,0 +1,11 @@
+HMM accuracy 84.15%, baseline 79.52% (difference +4.62 points, the effect of the transition model and smoothing).
+Known words 89.77%, unknown words 57.84%.
+Best tags:
+  PUNC: F1 0.998, test tokens 1431, training tokens 11015, unknown 0%
+  N: F1 0.922, test tokens 7542, training tokens 56925, unknown 14%
+  PREP: F1 0.902, test tokens 638, training tokens 4383, unknown 1%
+Worst tags:
+  ADV: F1 0.607, test tokens 305, training tokens 1841, unknown 2%
+  ADJP: F1 0.491, test tokens 241, training tokens 1811, unknown 27%
+  VPC: F1 0.246, test tokens 107, training tokens 672, unknown 80%
+Likely reasons: frequent tags and small closed classes are easier; rare tags, tags with many unknown words and tags sharing word forms are harder.
